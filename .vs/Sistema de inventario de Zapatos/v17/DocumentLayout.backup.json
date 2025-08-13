@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21E1A32A-67F2-46B9-ABB9-CF9A5D0253FB}|Modelos\\Modelos.csproj|C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\modelos\\entidadades\\zapato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21E1A32A-67F2-46B9-ABB9-CF9A5D0253FB}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidadades\\zapato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEAACCAC-4EE2-44D3-A211-8ACE53D9436F}|Vistas\\Vistas.csproj|c:\\users\\garbr\\onedrive\\escritorio\\sistema de inventario de zapatos 2\\sistema de inventario de zapatos\\vistas\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EEAACCAC-4EE2-44D3-A211-8ACE53D9436F}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21E1A32A-67F2-46B9-ABB9-CF9A5D0253FB}|Modelos\\Modelos.csproj|C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\modelos\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21E1A32A-67F2-46B9-ABB9-CF9A5D0253FB}|Modelos\\Modelos.csproj|solutionrelative:modelos\\conexion\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEAACCAC-4EE2-44D3-A211-8ACE53D9436F}|Vistas\\Vistas.csproj|C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\vistas\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEAACCAC-4EE2-44D3-A211-8ACE53D9436F}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEAACCAC-4EE2-44D3-A211-8ACE53D9436F}|Vistas\\Vistas.csproj|C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEAACCAC-4EE2-44D3-A211-8ACE53D9436F}|Vistas\\Vistas.csproj|solutionrelative:vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21E1A32A-67F2-46B9-ABB9-CF9A5D0253FB}|Modelos\\Modelos.csproj|C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\modelos\\entidadades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21E1A32A-67F2-46B9-ABB9-CF9A5D0253FB}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidadades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21E1A32A-67F2-46B9-ABB9-CF9A5D0253FB}|Modelos\\Modelos.csproj|C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\modelos\\entidadades\\talla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21E1A32A-67F2-46B9-ABB9-CF9A5D0253FB}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidadades\\talla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMantenimientoZapatos.cs",
+              "DocumentMoniker": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Vistas\\Formularios\\frmMantenimientoZapatos.cs",
+              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmMantenimientoZapatos.cs",
+              "ToolTip": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Vistas\\Formularios\\frmMantenimientoZapatos.cs",
+              "RelativeToolTip": "Vistas\\Formularios\\frmMantenimientoZapatos.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAiwIsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T21:20:01.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Zapato.cs",
+              "DocumentMoniker": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Modelos\\Entidadades\\Zapato.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidadades\\Zapato.cs",
+              "ToolTip": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Modelos\\Entidadades\\Zapato.cs*",
+              "RelativeToolTip": "Modelos\\Entidadades\\Zapato.cs*",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAkwHsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T20:50:13.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Talla.cs",
+              "DocumentMoniker": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Modelos\\Entidadades\\Talla.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidadades\\Talla.cs",
+              "ToolTip": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Modelos\\Entidadades\\Talla.cs",
+              "RelativeToolTip": "Modelos\\Entidadades\\Talla.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T20:49:59.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Modelos\\Entidadades\\Categoria.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidadades\\Categoria.cs",
+              "ToolTip": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Modelos\\Entidadades\\Categoria.cs",
+              "RelativeToolTip": "Modelos\\Entidadades\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T20:49:14.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmMantenimientoZapatos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Vistas\\Formularios\\frmMantenimientoZapatos.cs",
+              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmMantenimientoZapatos.cs",
+              "ToolTip": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Vistas\\Formularios\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\Formularios\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T19:51:07.907Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Vistas\\Program.cs",
+              "RelativeDocumentMoniker": "Vistas\\Program.cs",
+              "ToolTip": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Vistas\\Program.cs",
+              "RelativeToolTip": "Vistas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T19:49:12.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Modelos\\Conexion\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "Modelos\\Conexion\\ConexionDB.cs",
+              "ToolTip": "C:\\Users\\garbr\\OneDrive\\Escritorio\\Sistema de inventario de Zapatos 2\\Sistema de inventario de Zapatos\\Modelos\\Conexion\\ConexionDB.cs",
+              "RelativeToolTip": "Modelos\\Conexion\\ConexionDB.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T19:35:58.994Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
